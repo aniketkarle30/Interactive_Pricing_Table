@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Pricing Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <header>
+      <h1>Pricing Plans</h1>
+      <p>Choose the best plan for you</p>
+    </header>
+
+    <!-- Billing Selector -->
+    <div class="billing-toggle">
+      <label for="billing">Billing Type:</label>
+      <select id="billing">
+        <option value="monthly">Monthly</option>
+        <option value="yearly">Yearly (20% OFF)</option>
+      </select>
+    </div>
+
+    <table>
+      <caption>Subscription Pricing Table</caption>
+
+      <thead>
+        <tr>
+          <th>Features</th>
+          <th>Basic</th>
+          <th>Pro</th>
+          <th>Premium</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <!-- PRICE -->
+        <tr class="expandable-row">
+          <th>
+            <span class="tooltip">
+              Price ⓘ
+              <span class="tooltip-text">
+                Monthly subscription cost
+              </span>
+            </span>
+          </th>
+
+          <td class="price" data-monthly="499">₹499/month</td>
+          <td class="price" data-monthly="999">₹999/month</td>
+          <td class="price" data-monthly="1499">₹1499/month</td>
+        </tr>
+
+        <tr class="details-row">
+          <td colspan="4">
+            Includes monthly billing with no hidden charges.
+          </td>
+        </tr>
+
+        <!-- STORAGE -->
+        <tr class="expandable-row">
+          <th>
+            <span class="tooltip">
+              Storage ⓘ
+              <span class="tooltip-text">
+                Cloud storage available in each plan
+              </span>
+            </span>
+          </th>
+
+          <td>10 GB</td>
+          <td>50 GB</td>
+          <td>Unlimited</td>
+        </tr>
+
+        <tr class="details-row">
+          <td colspan="4">
+            Secure cloud storage with automatic backup.
+          </td>
+        </tr>
+
+        <!-- USERS -->
+        <tr class="expandable-row">
+          <th>
+            <span class="tooltip">
+              Users ⓘ
+              <span class="tooltip-text">
+                Number of users allowed
+              </span>
+            </span>
+          </th>
+
+          <td>1 User</td>
+          <td>5 Users</td>
+          <td>Unlimited</td>
+        </tr>
+
+        <tr class="details-row">
+          <td colspan="4">
+            Add team members based on your subscription plan.
+          </td>
+        </tr>
+
+        <!-- SUPPORT -->
+        <tr class="expandable-row">
+          <th>
+            <span class="tooltip">
+              Support ⓘ
+              <span class="tooltip-text">
+                Type of customer support included
+              </span>
+            </span>
+          </th>
+
+          <td>Email Support</td>
+          <td>Priority Support</td>
+          <td>24/7 Support</td>
+        </tr>
+
+        <tr class="details-row">
+          <td colspan="4">
+            Faster response times and premium help channels.
+          </td>
+        </tr>
+
+        <!-- BUTTONS -->
+        <tr>
+          <th>Action</th>
+          <td><button>Select</button></td>
+          <td><button>Select</button></td>
+          <td><button>Select</button></td>
+        </tr>
+
+      </tbody>
+    </table>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
